@@ -33,7 +33,7 @@ function Hero() {
             <span>Zaif</span>
           </h1>
 
-          <h2 className="hero-role">Mahasiswa Jurusan Ilmu Komputer & Digital — Menempuh S1 Informatika</h2>
+          <h2 className="hero-role">Mahasiswa Fakultas Ilmu Komputer & Digital — Menempuh S1 Informatika</h2>
 
           <p className="hero-description">
             Mahasiswa Universitas Muhammadiyah Semarang yang memiliki
