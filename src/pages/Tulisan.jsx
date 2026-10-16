@@ -30,7 +30,52 @@ const posts = [
       "Hanya sebuah cerita fiktif yang dapat dirasakan.",
     ],
   },
+  {
+    id: 3,
+    title: "LANGUE FOR LOGIC: BAHASA SEBAGAI FONDASI PEMAHAMAN DAN PENALARAN",
+    date: "17 Oktober 2026",
+    content: [
+      "Penguasaan bahasa bukan hanya tentang mengetahui kata, tetapi juga tentang memahami makna dan konsep yang diwakilinya.",
+      "Ketika saya mengatakan, “Rindu kamu,” mungkin di dalam pikiran saudara muncul gambaran tentang sebuah perasaan: keinginan untuk bertemu seseorang yang telah lama jauh atau tidak dijumpai. Saudara dapat memahami ungkapan tersebut karena kata-kata yang digunakan sudah akrab dalam kehidupan sehari-hari. Kata-kata itu menghubungkan bahasa dengan pengalaman yang pernah saudara rasakan atau bayangkan.",
+      "Namun, sekarang saya ingin memperkenalkan sebuah kata: *renjana*.",
+      "Apakah saudara langsung memahami maknanya? Apakah kata tersebut mampu membentuk gambaran yang jelas di dalam pikiran saudara, sebagaimana kata *rindu*?",
+      "Bagi sebagian orang, mungkin tidak. Bukan karena kata tersebut tidak memiliki makna, melainkan karena mereka belum mengenal atau memahami konsep yang diwakilinya. Padahal, *renjana* merupakan kosakata bahasa Indonesia yang merujuk pada perasaan hati yang kuat, seperti cinta kasih atau gairah.",
+      "Fenomena sederhana ini membawa kita pada sebuah pertanyaan: bagaimana seseorang dapat memahami makna dari sebuah bahasa apabila ia bahkan belum mengenali konsep yang terkandung di dalamnya?",
+      "Sekarang, mari kita beralih pada contoh kedua.",
+      "Ketika saya mengatakan kata *terpelajar*, mungkin saudara membayangkan seseorang yang memperoleh pendidikan, memiliki pengetahuan, dan memahami berbagai hal melalui proses belajar. Namun, bagaimana jika saya menggunakan kata *intelektual*? Apakah saudara memahami maknanya? Jika iya, apakah saudara juga memahami perbedaan di antara keduanya?",
+      "Sekilas, kedua kata tersebut mungkin tampak serupa. Namun, keduanya tidak sepenuhnya memiliki makna yang sama. *Terpelajar* merujuk pada seseorang yang memperoleh pendidikan atau memiliki pengetahuan, sedangkan *intelektual* lebih berkaitan dengan penggunaan kemampuan berpikir untuk memahami, mengkaji, dan mengembangkan gagasan.",
+      "Perbedaan tersebut menunjukkan bahwa penguasaan bahasa tidak berhenti pada kemampuan mengenali kata. Lebih jauh dari itu, bahasa memungkinkan kita membedakan konsep-konsep yang sekilas tampak serupa, tetapi sebenarnya memiliki makna yang berbeda.",
+      "Di sinilah saya melihat pentingnya penguasaan bahasa dalam proses berpikir manusia. Semakin luas kosakata yang kita pahami dan semakin dalam pemahaman kita terhadap maknanya, semakin banyak pula konsep yang dapat kita kenali, bedakan, dan ungkapkan secara tepat.",
+      "Tentu saja, banyaknya kosakata yang dikuasai seseorang tidak secara otomatis menjadikannya lebih cerdas. Namun, pemahaman bahasa yang baik dapat membantu seseorang menangkap perbedaan makna, mengolah informasi, serta menyusun pemikiran dengan lebih terstruktur.",
+      "Bagi saya, bahasa bukan sekadar alat untuk menyampaikan pikiran. Bahasa juga merupakan sarana yang membantu kita memahami pikiran orang lain, membentuk konsep di dalam benak kita, dan mengembangkan cara kita memandang dunia.",
+      "Pemikiran inilah yang kemudian membawa saya pada persoalan yang lebih besar: pendidikan.",
+      "Dalam proses belajar-mengajar, seorang pendidik tidak hanya bertugas menyampaikan informasi, tetapi juga memastikan bahwa informasi tersebut dapat dipahami oleh peserta didiknya. Sebab, keberhasilan menyampaikan materi tidak selalu berarti keberhasilan membuat seseorang memahami materi tersebut.",
+      "Bayangkan seorang guru menghabiskan satu jam untuk menjelaskan sebuah pelajaran dengan menggunakan istilah-istilah yang belum dikenal oleh murid-muridnya. Alih-alih berfokus pada inti materi, mereka justru harus mengerahkan perhatian untuk memahami arti dari kata-kata yang digunakan oleh gurunya.",
+      "Sebelum sempat mengolah informasi yang disampaikan, mereka sudah lebih dahulu berhadapan dengan hambatan bahasa. Akibatnya, perhatian yang seharusnya digunakan untuk memahami materi justru terbagi untuk menafsirkan istilah-istilah yang belum mereka kenal.",
+      "Dalam keadaan seperti ini, persoalannya belum tentu terletak pada kemampuan murid untuk memahami pelajaran. Bisa jadi, terdapat jarak antara bahasa yang digunakan oleh pendidik dan bahasa yang mampu dipahami oleh peserta didiknya.",
+      "Hal inilah yang menurut saya perlu mendapatkan perhatian lebih besar dalam dunia pendidikan. Seorang pendidik seharusnya tidak hanya menguasai materi yang diajarkan, tetapi juga mampu memilih bahasa yang sesuai dengan tingkat pemahaman murid-muridnya.",
+      "Menggunakan bahasa yang sederhana bukan berarti merendahkan kualitas ilmu atau menyederhanakan kebenaran secara berlebihan. Justru, kemampuan menjelaskan sesuatu yang kompleks dengan bahasa yang mudah dipahami merupakan bagian penting dari proses menyampaikan pengetahuan.",
+      "Sebab, tujuan pendidikan bukanlah sekadar membuat peserta didik mendengar dan mengingat informasi, melainkan membantu mereka memahami, mengolah, mempertanyakan, dan menggunakan informasi tersebut untuk membangun pemikiran mereka sendiri.",
+      "Pada akhirnya, saya ingin mengajak kita melihat bahasa bukan hanya sebagai kumpulan kata yang digunakan untuk berkomunikasi, melainkan sebagai salah satu fondasi penting dalam proses memahami dunia.",
+      "Sebab, sebelum seseorang mampu mengolah suatu gagasan, ia terlebih dahulu harus memahami apa yang sedang dikomunikasikan kepadanya. Dan sebelum pengetahuan dapat berkembang di dalam pikiran, makna dari pengetahuan itu harus terlebih dahulu dapat dijangkau oleh pemahaman.",
+      "**Barangkali, salah satu persoalan mendasar dalam pendidikan bukan hanya tentang seberapa banyak ilmu yang disampaikan, tetapi juga tentang seberapa jauh bahasa yang digunakan mampu membawa ilmu tersebut ke dalam pemahaman peserta didik.**",
+    ],
+  },
 ];
+
+// Mengubah *teks* menjadi miring dan **teks** menjadi tebal di dalam paragraf
+function formatText(text) {
+  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g);
+  return parts.map((part, i) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return <strong key={i}>{part.slice(2, -2)}</strong>;
+    }
+    if (part.startsWith("*") && part.endsWith("*")) {
+      return <em key={i}>{part.slice(1, -1)}</em>;
+    }
+    return part;
+  });
+}
 
 function Tulisan() {
   return (
@@ -53,7 +98,7 @@ function Tulisan() {
 
             <div className="tulisan-body" lang="id" translate="no">
               {post.content.map((paragraph, index) => (
-                <p key={index}>{paragraph}</p>
+                <p key={index}>{formatText(paragraph)}</p>
               ))}
             </div>
 
