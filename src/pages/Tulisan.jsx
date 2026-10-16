@@ -32,7 +32,7 @@ const posts = [
   },
   {
     id: 3,
-    title: "LANGUE FOR LOGIC: BAHASA SEBAGAI FONDASI PEMAHAMAN DAN PENALARAN",
+    title: "Language for reasoning : Bahasa Sebagai Fondasi Pemahaman & Penalaran",
     date: "17 Oktober 2026",
     content: [
       "Penguasaan bahasa bukan hanya tentang mengetahui kata, tetapi juga tentang memahami makna dan konsep yang diwakilinya.",
